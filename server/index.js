@@ -3,7 +3,7 @@ import cors from 'cors';
 import morgan from 'morgan';
 import path from 'path';
 import fs from 'fs';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 import { config } from './config/index.js';
 
 import healthRoutes from './routes/healthRoutes.js';
@@ -69,15 +69,18 @@ if (fs.existsSync(distPath)) {
 app.use(notFoundHandler);
 app.use(errorHandler);
 
-// Start Server
-const server = app.listen(config.port, () => {
-  console.log(`\n=================================================`);
-  console.log(`🚀 Rulax Technology Backend Server running!`);
-  console.log(`📡 URL: http://localhost:${config.port}`);
-  console.log(`🏥 Health Check: http://localhost:${config.port}/api/health`);
-  console.log(`📝 Contact API: http://localhost:${config.port}/api/contact`);
-  console.log(`🔧 Mode: ${config.nodeEnv}`);
-  console.log(`=================================================\n`);
-});
+// Start Server only when the file is executed directly.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  app.listen(config.port, () => {
+    console.log(`\n=================================================`);
+    console.log(`🚀 Rulax Technology Backend Server running!`);
+    console.log(`📡 URL: http://localhost:${config.port}`);
+    console.log(`🏥 Health Check: http://localhost:${config.port}/api/health`);
+    console.log(`📝 Contact API: http://localhost:${config.port}/api/contact`);
+    console.log(`🔧 Mode: ${config.nodeEnv}`);
+    console.log(`=================================================\n`);
+  });
+}
 
+export { app };
 export default app;

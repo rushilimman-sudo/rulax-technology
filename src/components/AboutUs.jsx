@@ -10,7 +10,7 @@ export default function AboutUs() {
   const founders = [
     {
       name: 'Lakshith',
-      role: 'Co-Founder • Head of Product & AI',
+      role: 'Founder • Head of Product & AI',
       image: lakshithImg,
       initials: 'L',
       focus: 'Product Innovation & AI Systems',
@@ -24,7 +24,7 @@ export default function AboutUs() {
     },
     {
       name: 'Rushil',
-      role: 'Co-Founder • Chief Technology Architect',
+      role: 'Founder • Chief Technology Architect',
       image: rushilImg,
       initials: 'R',
       focus: 'Distributed Systems & Cloud Architecture',
@@ -147,7 +147,7 @@ export default function AboutUs() {
         <div className="border-t border-[#EAF3FF] pt-16">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-mono font-extrabold text-[#00A3FF] uppercase tracking-widest">
-              [ CO-FOUNDERS & CHIEF DIRECTORS ]
+              [ FOUNDERS & CHIEF DIRECTORS ]
             </span>
             <h3 className="text-3xl sm:text-5xl font-black text-[#101828] mt-2 tracking-tight">
               Executive Leadership
@@ -179,6 +179,7 @@ export default function AboutUs() {
                             src={founder.image} 
                             alt={`${founder.name} - ${founder.role}`}
                             className="w-full h-full object-cover object-center"
+                            style={{ objectPosition: 'center 18%' }}
                             loading="lazy"
                           />
                         </div>
@@ -191,7 +192,7 @@ export default function AboutUs() {
 
                     <div className="text-center sm:text-left">
                       <span className="text-xs font-mono font-extrabold text-[#00A3FF] uppercase tracking-wider">
-                        CO-FOUNDER 0{index + 1}
+                        FOUNDER 0{index + 1}
                       </span>
                       <h4 className="text-3xl font-black text-[#101828] mt-1 tracking-tight">
                         {founder.name}

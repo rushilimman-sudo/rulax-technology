@@ -143,12 +143,12 @@ export default function SideNavbar({
             <div className="flex -space-x-2 shrink-0">
               <img 
                 src={lakshithImg} 
-                alt="Lakshith - Co-Founder" 
+                alt="Lakshith - Founder"
                 className="w-8 h-8 rounded-full object-cover border-2 border-white shadow-xs" 
               />
               <img 
                 src={rushilImg} 
-                alt="Rushil - Co-Founder" 
+                alt="Rushil - Founder"
                 className="w-8 h-8 rounded-full object-cover border-2 border-white shadow-xs" 
               />
             </div>
@@ -157,7 +157,7 @@ export default function SideNavbar({
                 RULAX TECHNOLOGY • EST. 2027
               </p>
               <p className="text-[11px] text-[#667085] mt-0.5 truncate">
-                Co-Founders <span className="font-semibold text-slate-800">Lakshith</span> & <span className="font-semibold text-slate-800">Rushil</span>
+                Founders <span className="font-semibold text-slate-800">Lakshith</span> & <span className="font-semibold text-slate-800">Rushil</span>
               </p>
             </div>
           </div>
