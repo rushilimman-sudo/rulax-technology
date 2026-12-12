@@ -1,0 +1,15 @@
+{
+  "name": "rulax-device-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rulax Device Bridge — Secure local Windows companion service for Rulax AI.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "pair-code": "node src/pairCode.js",
+    "test": "node --test tests/bridge.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

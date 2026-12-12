@@ -1,0 +1,15 @@
+{
+  "pairings": {
+    "usr_rulax_demo": {
+      "userId": "usr_rulax_demo",
+      "deviceId": "9c7d81f8-b393-4ef4-b89c-d1a824a1cd48",
+      "deviceName": "Thomas",
+      "platform": "win32",
+      "osRelease": "10.0.19045",
+      "bridgeUrl": "http://127.0.0.1:48795",
+      "deviceTokenEnc": "af5950407d134df2798b71d6:2e94fa19c29d060880f37cc9757bfb59:faf813a8237bcc4aaa4d0e471a36940d6507e8c37defaa09e5179cc36cbbb806761bfd2fc2f607a3f4b7fd9fc095b2b9522ebc6859115db214367841d4136c54",
+      "hmacKeyEnc": "08f7a3cfc807e13b9f73d9b2:5dbce9e330a0355e8b58bcadebd5a415:63d3fa5285995be5290cd1242c3c8dd5c24d4658cb03498b6e938cdbc348bc25b4a9fa983e171a3b860d3a25ef09c109638c6d360522ccd333c38ce01a319ab4",
+      "pairedAt": "2026-12-11T02:36:38.716Z"
+    }
+  }
+}

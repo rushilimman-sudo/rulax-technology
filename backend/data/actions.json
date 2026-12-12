@@ -1,0 +1,1700 @@
+{
+  "permissions": {
+    "usr_rulax_demo": {
+      "tool.organize_information": {
+        "policy": "granted",
+        "reason": "Granted by user",
+        "grantedAt": "2026-12-10T02:28:13.871Z",
+        "revokedAt": null,
+        "updatedAt": "2026-12-10T02:28:13.871Z"
+      }
+    }
+  },
+  "approvedApps": {
+    "usr_rulax_demo": [
+      {
+        "appId": "rulax-notes",
+        "name": "Rulax Notes",
+        "category": "productivity",
+        "url": "/#workspace",
+        "description": "Organize notes, folders, and structured summaries.",
+        "granted": true,
+        "grantedAt": "2026-12-10T02:27:58.599Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "rulax-docs",
+        "name": "Rulax Docs",
+        "category": "documents",
+        "url": "/#workspace",
+        "description": "Draft and edit workspace documents.",
+        "granted": true,
+        "grantedAt": "2026-12-10T02:27:58.599Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "rulax-calendar",
+        "name": "Rulax Calendar",
+        "category": "routine",
+        "url": "https://calendar.google.com",
+        "description": "View and manage daily schedule.",
+        "granted": true,
+        "grantedAt": "2026-12-10T02:27:58.599Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "rulax-analytics",
+        "name": "Rulax Analytics",
+        "category": "workspace",
+        "url": "/#activity",
+        "description": "Inspect assistant execution and security telemetry.",
+        "granted": true,
+        "grantedAt": "2026-12-10T02:27:58.599Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "notepad",
+        "name": "notepad",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T02:56:57.244Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "paint",
+        "name": "paint",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T03:01:06.338Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "file-explorer",
+        "name": "file-explorer",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T03:01:08.235Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "snipping-tool",
+        "name": "snipping-tool",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T03:01:12.936Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "task-manager",
+        "name": "task-manager",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T03:01:16.323Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "microsoft-edge",
+        "name": "microsoft-edge",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": true,
+        "grantedAt": "2026-12-11T03:01:22.496Z",
+        "revokedAt": null
+      },
+      {
+        "appId": "google-chrome",
+        "name": "google-chrome",
+        "category": "application",
+        "url": "",
+        "description": "User-approved application",
+        "granted": false,
+        "grantedAt": "2026-12-11T03:01:26.548Z",
+        "revokedAt": "2026-12-11T03:01:29.866Z"
+      }
+    ]
+  },
+  "pendingActions": {
+    "ab665cbb-2f89-4885-a558-1859fa56abd2": {
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "toolName": "device_open_app",
+      "displayName": "Open Windows Application",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "isSensitive": false,
+      "isIrreversible": false,
+      "args": {
+        "appName": "Edge"
+      },
+      "sanitizedArgs": {
+        "appName": "Edge"
+      },
+      "explanation": {
+        "title": "Open Windows app \"Edge\"",
+        "summary": "Launch \"Edge\" on your connected Windows computer.",
+        "target": "Edge",
+        "impact": "Starts the selected desktop application on your Windows PC.",
+        "consequences": "Approved apps can launch automatically in the future if remembered."
+      },
+      "reason": "\"Microsoft Edge\" is not yet in your approved Windows applications list.",
+      "expiresAt": "2026-12-11T03:07:35.323Z",
+      "source": "ai_assistant",
+      "id": "ab665cbb-2f89-4885-a558-1859fa56abd2",
+      "status": "executed",
+      "createdAt": "2026-12-11T02:52:35.326Z",
+      "resolvedAt": "2026-12-11T02:52:48.545Z",
+      "receipt": {
+        "receiptId": "rcpt_317122f22d79",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T02:52:48.535Z",
+        "summary": "Opened Microsoft Edge on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "microsoft-edge",
+            "name": "Microsoft Edge",
+            "target": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+            "pid": 6604
+          }
+        }
+      }
+    },
+    "b2ef2feb-b7b5-4a50-aa49-97050d13eef1": {
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "toolName": "device_open_app",
+      "displayName": "Open Windows Application",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "isSensitive": false,
+      "isIrreversible": false,
+      "args": {
+        "appName": "File Explorer"
+      },
+      "sanitizedArgs": {
+        "appName": "File Explorer"
+      },
+      "explanation": {
+        "title": "Open Windows app \"File Explorer\"",
+        "summary": "Launch \"File Explorer\" on your connected Windows computer.",
+        "target": "File Explorer",
+        "impact": "Starts the selected desktop application on your Windows PC.",
+        "consequences": "Approved apps can launch automatically in the future if remembered."
+      },
+      "reason": "\"File Explorer\" is not yet in your approved Windows applications list.",
+      "expiresAt": "2026-12-11T03:08:41.974Z",
+      "source": "ai_assistant",
+      "id": "b2ef2feb-b7b5-4a50-aa49-97050d13eef1",
+      "status": "executed",
+      "createdAt": "2026-12-11T02:53:41.979Z",
+      "resolvedAt": "2026-12-11T02:53:51.045Z",
+      "receipt": {
+        "receiptId": "rcpt_9b94d6035bbb",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T02:53:51.036Z",
+        "summary": "Opened File Explorer on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "file-explorer",
+            "name": "File Explorer",
+            "target": "C:\\Windows\\explorer.exe",
+            "pid": 10492
+          }
+        }
+      }
+    },
+    "d8e1d9d1-ae3e-4f04-9e9f-6ba73b10ed1a": {
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "toolName": "device_open_app",
+      "displayName": "Open Windows Application",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "isSensitive": false,
+      "isIrreversible": false,
+      "args": {
+        "appName": "Word"
+      },
+      "sanitizedArgs": {
+        "appName": "Word"
+      },
+      "explanation": {
+        "title": "Open Windows app \"Word\"",
+        "summary": "Launch \"Word\" on your connected Windows computer.",
+        "target": "Word",
+        "impact": "Starts the selected desktop application on your Windows PC.",
+        "consequences": "Approved apps can launch automatically in the future if remembered."
+      },
+      "reason": "\"Wordpad\" is not yet in your approved Windows applications list.",
+      "expiresAt": "2026-12-11T03:16:36.097Z",
+      "source": "ai_assistant",
+      "id": "d8e1d9d1-ae3e-4f04-9e9f-6ba73b10ed1a",
+      "status": "executed",
+      "createdAt": "2026-12-11T03:01:36.101Z",
+      "resolvedAt": "2026-12-11T03:01:47.973Z",
+      "receipt": {
+        "receiptId": "rcpt_66c8594f8ec0",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T03:01:47.956Z",
+        "summary": "Opened Wordpad on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "wordpad",
+            "name": "Wordpad",
+            "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Wordpad.lnk",
+            "pid": 14452
+          }
+        }
+      }
+    }
+  },
+  "activityHistory": [
+    {
+      "id": "56927f0d-3903-4b07-b326-2f19c0f3c7d4",
+      "timestamp": "2026-12-11T08:14:04.106Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Tamizhaga Vetri Kazhagam Vijay election result Tamil Nadu"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "64391185-4224-42ee-ad80-e15a0a963d23",
+      "timestamp": "2026-12-11T08:14:02.326Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Tamil Nadu Legislative Assembly election results 2026 Vijay TVK"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "16611682-cd9e-4413-b214-2415f817705a",
+      "timestamp": "2026-12-11T08:13:48.726Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Tamil Nadu political party TVK Vijay"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "eec9a5ee-940a-49b4-92d5-8d383dd4aac3",
+      "timestamp": "2026-12-11T08:13:30.959Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Tamil Nadu Chief Minister 2026"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "58d47e4e-b400-4029-9a60-84216b58ac63",
+      "timestamp": "2026-12-11T08:13:29.718Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "who is the current Chief Minister of Tamil Nadu"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "972c9ad2-8659-4633-b1ba-8e0ed9a6c904",
+      "timestamp": "2026-12-11T08:13:07.104Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "current date today"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "a55ace3a-1d3f-4d46-aad1-62947ae405f2",
+      "timestamp": "2026-12-11T08:08:31.019Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "cfc5b874-a825-4116-83ef-abf57e3cb4cc",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "current year 2026"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "71dce3cf-d237-4e51-b755-3500859846f2",
+      "timestamp": "2026-12-11T03:02:12.874Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Opened File Explorer on your Windows device.",
+      "sanitizedArgs": {
+        "appName": "File Explorer"
+      },
+      "receipt": {
+        "receiptId": "rcpt_9f01f27b0b8c",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T03:02:12.872Z",
+        "summary": "Opened File Explorer on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "file-explorer",
+            "name": "File Explorer",
+            "target": "C:\\Windows\\explorer.exe",
+            "pid": 14392
+          }
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "2d82e7ee-d225-4941-bb54-9d9836168471",
+      "timestamp": "2026-12-11T03:01:47.962Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "d8e1d9d1-ae3e-4f04-9e9f-6ba73b10ed1a",
+      "eventType": "approved_and_executed",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Opened Wordpad on your Windows device.",
+      "sanitizedArgs": {
+        "appName": "Word"
+      },
+      "receipt": {
+        "receiptId": "rcpt_66c8594f8ec0",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T03:01:47.956Z",
+        "summary": "Opened Wordpad on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "wordpad",
+            "name": "Wordpad",
+            "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Wordpad.lnk",
+            "pid": 14452
+          }
+        }
+      },
+      "source": "explicit_approval"
+    },
+    {
+      "id": "cc1e2e6a-5b45-42d7-b09d-edf17ae0badf",
+      "timestamp": "2026-12-11T03:01:36.112Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "d8e1d9d1-ae3e-4f04-9e9f-6ba73b10ed1a",
+      "eventType": "approval_requested",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "pending_approval",
+      "confirmed": false,
+      "summary": "Paused \"Open Windows app \"Word\"\" — awaiting explicit user approval.",
+      "sanitizedArgs": {
+        "appName": "Word"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "23dce85d-c047-423f-9511-b4c022a75911",
+      "timestamp": "2026-12-11T03:01:29.883Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_revoked",
+      "toolName": "open_application",
+      "permissionKey": "app.google-chrome",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "revoked",
+      "confirmed": true,
+      "summary": "Revoked autonomous launch permission for app \"google-chrome\"."
+    },
+    {
+      "id": "59f16463-5fa3-4bbe-ade0-7f62f82595b2",
+      "timestamp": "2026-12-11T03:01:26.570Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.google-chrome",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"google-chrome\"."
+    },
+    {
+      "id": "1f1e2f93-2006-497a-b854-604ebb764109",
+      "timestamp": "2026-12-11T03:01:22.772Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.google-chrome",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"google-chrome\"."
+    },
+    {
+      "id": "4fcb88bd-54a1-4a58-91c5-818f3c7fe651",
+      "timestamp": "2026-12-11T03:01:22.535Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.microsoft-edge",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"microsoft-edge\"."
+    },
+    {
+      "id": "e60fffd1-50b3-4a95-879f-4fdfe00bc512",
+      "timestamp": "2026-12-11T03:01:19.136Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.microsoft-edge",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"microsoft-edge\"."
+    },
+    {
+      "id": "e2810309-cf7c-4412-b472-23526378a1be",
+      "timestamp": "2026-12-11T03:01:16.730Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.task-manager",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"task-manager\"."
+    },
+    {
+      "id": "f22e35a7-517c-448a-9d4e-c62eb911b648",
+      "timestamp": "2026-12-11T03:01:12.950Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.snipping-tool",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"snipping-tool\"."
+    },
+    {
+      "id": "7833e0a4-358e-46db-b711-d80da23cdf2f",
+      "timestamp": "2026-12-11T03:01:08.251Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.file-explorer",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"file-explorer\"."
+    },
+    {
+      "id": "187920e2-7a9d-446e-8192-fc9c35979c2a",
+      "timestamp": "2026-12-11T03:01:06.349Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.paint",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"paint\"."
+    },
+    {
+      "id": "f6e63e9b-50a4-44c4-ad16-242befd8ee40",
+      "timestamp": "2026-12-11T02:56:57.277Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "open_application",
+      "permissionKey": "app.notepad",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous launch permission for app \"notepad\"."
+    },
+    {
+      "id": "27d06377-b1fe-42c7-a2c1-fdcff0aa3e0e",
+      "timestamp": "2026-12-11T02:54:14.465Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_open_website",
+      "permissionKey": "tool.device_open_website",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "spawn EPERM",
+      "sanitizedArgs": {
+        "url": "https://www.google.com"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "760203e4-bdf1-4df3-b539-2cd3b87433a8",
+      "timestamp": "2026-12-11T02:53:51.039Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "b2ef2feb-b7b5-4a50-aa49-97050d13eef1",
+      "eventType": "approved_and_executed",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Opened File Explorer on your Windows device.",
+      "sanitizedArgs": {
+        "appName": "File Explorer"
+      },
+      "receipt": {
+        "receiptId": "rcpt_9b94d6035bbb",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T02:53:51.036Z",
+        "summary": "Opened File Explorer on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "file-explorer",
+            "name": "File Explorer",
+            "target": "C:\\Windows\\explorer.exe",
+            "pid": 10492
+          }
+        }
+      },
+      "source": "explicit_approval"
+    },
+    {
+      "id": "7ac4056c-e918-49a1-9c86-78b3d6f01c0b",
+      "timestamp": "2026-12-11T02:53:41.991Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "b2ef2feb-b7b5-4a50-aa49-97050d13eef1",
+      "eventType": "approval_requested",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "pending_approval",
+      "confirmed": false,
+      "summary": "Paused \"Open Windows app \"File Explorer\"\" — awaiting explicit user approval.",
+      "sanitizedArgs": {
+        "appName": "File Explorer"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "4da55ef5-5a10-4693-b206-130faf2d8881",
+      "timestamp": "2026-12-11T02:52:48.537Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "ab665cbb-2f89-4885-a558-1859fa56abd2",
+      "eventType": "approved_and_executed",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Opened Microsoft Edge on your Windows device.",
+      "sanitizedArgs": {
+        "appName": "Edge"
+      },
+      "receipt": {
+        "receiptId": "rcpt_317122f22d79",
+        "toolName": "device_open_app",
+        "confirmed": true,
+        "executedAt": "2026-12-11T02:52:48.535Z",
+        "summary": "Opened Microsoft Edge on your Windows device.",
+        "data": {
+          "app": {
+            "appId": "microsoft-edge",
+            "name": "Microsoft Edge",
+            "target": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+            "pid": 6604
+          }
+        }
+      },
+      "source": "explicit_approval"
+    },
+    {
+      "id": "5928f7fd-b592-48d2-9c1a-75d3ffa00be1",
+      "timestamp": "2026-12-11T02:52:35.333Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": "ab665cbb-2f89-4885-a558-1859fa56abd2",
+      "eventType": "approval_requested",
+      "toolName": "device_open_app",
+      "permissionKey": "tool.device_open_app",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "pending_approval",
+      "confirmed": false,
+      "summary": "Paused \"Open Windows app \"Edge\"\" — awaiting explicit user approval.",
+      "sanitizedArgs": {
+        "appName": "Edge"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "1d428b27-a80b-4971-8f1a-156da537d176",
+      "timestamp": "2026-12-11T02:52:03.102Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Joseph Vijay actor politician biography"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "43aaffe3-c201-4d71-8d11-48c2092b52b8",
+      "timestamp": "2026-12-11T02:51:50.148Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Vijay"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "7143b8c3-10b5-4f97-952b-b4b123eb06d3",
+      "timestamp": "2026-12-11T02:48:10.596Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "eventType": "action_blocked",
+      "toolName": "device_open_website",
+      "permissionKey": "tool.device_open_website",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "denied_by_policy",
+      "confirmed": false,
+      "summary": "Blocked \"Open Website in Windows Browser\": Your Windows computer (Thomas) is currently disconnected. Start Rulax Device Bridge to reconnect.",
+      "sanitizedArgs": {
+        "url": "https://www.youtube.com"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "5655fc05-137c-4b8f-b3ed-acdc6e313707",
+      "timestamp": "2026-12-11T02:46:57.532Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_open_website",
+      "permissionKey": "tool.device_open_website",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "spawn EPERM",
+      "sanitizedArgs": {
+        "url": "https://www.youtube.com"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "22166bbc-064a-4993-abd8-f094b1f56e7a",
+      "timestamp": "2026-12-11T02:46:16.810Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_open_website",
+      "permissionKey": "tool.device_open_website",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "spawn EPERM",
+      "sanitizedArgs": {
+        "url": "https://www.youtube.com"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "9a71e8d1-9631-4b23-b2cf-ce09685a64ef",
+      "timestamp": "2026-12-11T02:45:58.878Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_open_website",
+      "permissionKey": "tool.device_open_website",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "spawn EPERM",
+      "sanitizedArgs": {
+        "url": "https://www.youtube.com"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "67255657-961a-4dc6-abbc-a045cdc8ecda",
+      "timestamp": "2026-12-11T02:45:34.317Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "6335d933-dba8-43b7-81e9-e08503ae919b",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_bluetooth_status",
+      "permissionKey": "tool.device_bluetooth_status",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Command failed: powershell.exe -NoProfile -NonInteractive -InputFormat None -ExecutionPolicy Bypass -File C:\\Users\\LENOVO\\AppData\\Local\\Temp\\rulax-ps-8936-[REDACTED_CARD]-5fc3902516f74.ps1",
+      "sanitizedArgs": {},
+      "source": "ai_assistant"
+    },
+    {
+      "id": "5b7f008e-9d82-450c-b7dc-53adabc7f249",
+      "timestamp": "2026-12-11T02:44:54.675Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": null,
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_bluetooth_status",
+      "permissionKey": "tool.device_bluetooth_status",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Command failed: powershell.exe -NoProfile -NonInteractive -InputFormat None -ExecutionPolicy Bypass -File C:\\Users\\LENOVO\\AppData\\Local\\Temp\\rulax-ps-8936-[REDACTED_CARD]-d3df17a80f2f.ps1",
+      "sanitizedArgs": {},
+      "source": "ai_assistant"
+    },
+    {
+      "id": "d015833b-3745-41ce-97d6-189558b78559",
+      "timestamp": "2026-12-11T02:44:06.423Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": null,
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "device_bluetooth_status",
+      "permissionKey": "tool.device_bluetooth_status",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Command failed: powershell.exe -NoProfile -NonInteractive -InputFormat None -ExecutionPolicy Bypass -File C:\\Users\\LENOVO\\AppData\\Local\\Temp\\rulax-ps-8936-[REDACTED_CARD]-9e97dabd69df5.ps1",
+      "sanitizedArgs": {},
+      "source": "ai_assistant"
+    },
+    {
+      "id": "94d63c83-f0a0-41b9-a9ff-5b88a1a303ad",
+      "timestamp": "2026-12-11T02:15:10.389Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "9a6ec07c-ecb8-456c-9dfd-0b31c08e6549",
+      "eventType": "action_blocked",
+      "toolName": "device_bluetooth_scan",
+      "permissionKey": "tool.device_bluetooth_scan",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "denied_by_policy",
+      "confirmed": false,
+      "summary": "Blocked \"Scan Nearby Bluetooth Devices\": No Windows computer is paired yet. Open Device Bridge in Rulax to pair your device.",
+      "sanitizedArgs": {
+        "timeoutMs": 4500,
+        "includeUnnamed": true
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "e1173630-814a-4a9b-b08a-a8627b66831f",
+      "timestamp": "2026-12-11T02:12:21.104Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": null,
+      "eventType": "action_blocked",
+      "toolName": "device_bluetooth_scan",
+      "permissionKey": "tool.device_bluetooth_scan",
+      "category": "device",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "denied_by_policy",
+      "confirmed": false,
+      "summary": "Blocked \"Scan Nearby Bluetooth Devices\": No Windows computer is paired yet. Open Device Bridge in Rulax to pair your device.",
+      "sanitizedArgs": {
+        "timeoutMs": 5000
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "0ba8ecec-82f9-4cd1-8db5-47f984e04c70",
+      "timestamp": "2026-12-10T10:48:02.345Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "01dcc07b-7483-451c-b187-0a01874265c0",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "BMW M4 price 2024 2025"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "18be8ad9-09dd-40ef-8064-80b7622e050a",
+      "timestamp": "2026-12-10T10:32:38.340Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": null,
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "TTF Vasan vehicle collection cars bikes how many"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "11c99c74-92fa-43d3-8922-e97a8c89ab51",
+      "timestamp": "2026-12-10T10:32:36.762Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": null,
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "ttfvasan vehicles list collection cars bikes"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "5aa3f97c-498e-43fb-99b3-d281b1a513b7",
+      "timestamp": "2026-12-10T10:23:49.578Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "current Chief Minister of Tamil Nadu 2025 2026"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "de7812e0-c411-405a-a62e-a59820692827",
+      "timestamp": "2026-12-10T10:22:27.642Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "TTF Vasan Indian YouTuber biker"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "36861567-7ea1-4a23-a833-ba8520ddd3b5",
+      "timestamp": "2026-12-10T10:22:26.145Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"TTF Vasan\".",
+      "sanitizedArgs": {
+        "query": "TTF Vasan"
+      },
+      "receipt": {
+        "receiptId": "rcpt_7f0225845baf",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-10T10:22:26.144Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"TTF Vasan\".",
+        "data": {
+          "query": "TTF Vasan",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "b7fc7049-4693-432a-8367-34d5ec6ae982",
+      "timestamp": "2026-12-10T10:22:25.405Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "TTF Vasan"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "35d70f4e-f4c2-4099-8442-82b8115f21c1",
+      "timestamp": "2026-12-10T10:16:49.876Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"sheru bhai\".",
+      "sanitizedArgs": {
+        "query": "sheru bhai"
+      },
+      "receipt": {
+        "receiptId": "rcpt_4d7f06589be6",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-10T10:16:49.873Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"sheru bhai\".",
+        "data": {
+          "query": "sheru bhai",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "96ce7ea7-e20c-4cce-8309-037182b9b4db",
+      "timestamp": "2026-12-10T10:16:35.293Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "recall_memory",
+      "permissionKey": "tool.recall_memory",
+      "category": "memory",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Retrieved 0 memory item(s) and 0 past chat match(es).",
+      "sanitizedArgs": {
+        "query": "shere bhai"
+      },
+      "receipt": {
+        "receiptId": "rcpt_1c8f138796bd",
+        "toolName": "recall_memory",
+        "confirmed": true,
+        "executedAt": "2026-12-10T10:16:35.291Z",
+        "summary": "Retrieved 0 memory item(s) and 0 past chat match(es).",
+        "data": {
+          "memories": [],
+          "pastConversations": [],
+          "ongoingProjects": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "2ca56ff5-b20e-4822-af95-fd5cc62f85ee",
+      "timestamp": "2026-12-10T10:16:34.222Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"shere bhai\".",
+      "sanitizedArgs": {
+        "query": "shere bhai"
+      },
+      "receipt": {
+        "receiptId": "rcpt_f174ac6fdaef",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-10T10:16:34.221Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"shere bhai\".",
+        "data": {
+          "query": "shere bhai",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "3ac44f79-dff3-4cd3-8586-c5b5b312e037",
+      "timestamp": "2026-12-10T10:15:09.474Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Hyundai Grand i10 Nios Sportz current price India ex showroom"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "42b4f2e3-8226-4969-b055-a64780cce4f6",
+      "timestamp": "2026-12-10T10:13:55.893Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Mahindra BE6 price current ex showroom India"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "b5c993fc-362a-439c-ad5c-3d2f3ecb23ff",
+      "timestamp": "2026-12-10T10:13:26.293Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "Mahindra BE 6 price release date"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "46eaed98-ad4c-4604-b367-7587739e5026",
+      "timestamp": "2026-12-10T10:12:59.008Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "KTM 390 Duke Gen 3 price in India ex-showroom"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "e4b51c4b-2401-4de2-921e-e6b8b4d3cfc8",
+      "timestamp": "2026-12-10T10:12:16.811Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "KTM 390 price India 2025"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "2ccd3366-21eb-4576-8537-99cb44a1ce83",
+      "timestamp": "2026-12-10T10:09:42.695Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "dd3e196f-557e-4ba6-82ca-65bb8aef9c65",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "TTF Vasan bio profile news"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "38e88d8f-2c23-41d2-822b-8903b4c7cd19",
+      "timestamp": "2026-12-10T02:30:58.348Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "https://zenvoratechnology.com/"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "abb44912-4373-4dd4-90b2-6bc59b762310",
+      "timestamp": "2026-12-10T02:30:41.990Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "https://zenvoratechnology.com/"
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "aa5a4522-3bf9-4ff5-8439-d28a0d11a3ed",
+      "timestamp": "2026-12-10T02:30:04.207Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "open_application",
+      "permissionKey": "tool.open_application",
+      "category": "applications",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Opened Rulax Docs.",
+      "sanitizedArgs": {
+        "appName": "Rulax Docs",
+        "url": "rulax://docs/rushil"
+      },
+      "receipt": {
+        "receiptId": "rcpt_8ba46d1e381c",
+        "toolName": "open_application",
+        "confirmed": true,
+        "executedAt": "2026-12-10T02:30:04.205Z",
+        "summary": "Opened Rulax Docs.",
+        "data": {
+          "app": {
+            "appId": "rulax-docs",
+            "name": "Rulax Docs",
+            "url": "/#workspace"
+          },
+          "clientEffect": {
+            "type": "open_app",
+            "appId": "rulax-docs",
+            "name": "Rulax Docs",
+            "url": "/#workspace"
+          }
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "6ad95666-487c-4bd5-8c1e-9a240a7fef45",
+      "timestamp": "2026-12-10T02:29:34.932Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "create_document",
+      "permissionKey": "tool.create_document",
+      "category": "documents",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Created document \"rushil\" (ID: 3a9ffe9d).",
+      "sanitizedArgs": {
+        "title": "rushil",
+        "content": "hi",
+        "kind": "document",
+        "folder": "Documents"
+      },
+      "receipt": {
+        "receiptId": "rcpt_4aba4235cf4d",
+        "toolName": "create_document",
+        "confirmed": true,
+        "executedAt": "2026-12-10T02:29:34.929Z",
+        "summary": "Created document \"rushil\" (ID: 3a9ffe9d).",
+        "data": {
+          "item": {
+            "id": "3a9ffe9d-921d-40aa-a117-797a71289f9f",
+            "folder": "Documents",
+            "tags": [],
+            "status": "saved",
+            "metadata": {},
+            "createdAt": "2026-12-10T02:29:34.918Z",
+            "updatedAt": "2026-12-10T02:29:34.918Z",
+            "userId": "usr_rulax_demo",
+            "kind": "document",
+            "title": "rushil",
+            "content": "hi"
+          }
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "03caf971-b1e7-438b-88b6-99f8e19e5a39",
+      "timestamp": "2026-12-10T02:28:45.676Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"rulax ai\".",
+      "sanitizedArgs": {
+        "query": "rulax ai"
+      },
+      "receipt": {
+        "receiptId": "rcpt_25516eef7873",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-10T02:28:45.674Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"rulax ai\".",
+        "data": {
+          "query": "rulax ai",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "db484e1e-30e6-4410-9c78-ea0ab4a42e53",
+      "timestamp": "2026-12-10T02:28:13.878Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_granted",
+      "toolName": "organize_information",
+      "permissionKey": "tool.organize_information",
+      "category": "organization",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "granted",
+      "confirmed": true,
+      "summary": "Granted autonomous permission for \"Organize Information\"."
+    },
+    {
+      "id": "6e08ffe9-a210-405a-8266-26ae58f449b8",
+      "timestamp": "2026-12-10T02:28:10.302Z",
+      "userId": "usr_rulax_demo",
+      "eventType": "permission_revoked",
+      "toolName": "organize_information",
+      "permissionKey": "tool.organize_information",
+      "category": "organization",
+      "riskLevel": "low",
+      "autonomous": false,
+      "status": "ask",
+      "confirmed": true,
+      "summary": "Revoked autonomous permission for \"Organize Information\" (now requires explicit approval)."
+    },
+    {
+      "id": "e009b700-211a-4973-a261-64612d0fb91c",
+      "timestamp": "2026-12-10T02:27:01.927Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "https://zenvoratechnology.com/",
+        "urls": [
+          "https://zenvoratechnology.com/"
+        ]
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "f29341df-f3dd-4369-bc8e-ac308ac2e6db",
+      "timestamp": "2026-12-10T02:26:42.158Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "4a8cbcec-c0df-4c12-abf2-58e14c2b7591",
+      "actionId": null,
+      "eventType": "action_failed",
+      "toolName": "web_research",
+      "permissionKey": "tool.web_research",
+      "category": "internet",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "failed",
+      "confirmed": false,
+      "summary": "Execution failed for \"Internet Search & Research\": Rulax AI request failed (429).",
+      "sanitizedArgs": {
+        "query": "https://zenvoratechnology.com/",
+        "urls": [
+          "https://zenvoratechnology.com/"
+        ]
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "ee8ef032-d664-4da2-aa80-2a9ae4a9ca60",
+      "timestamp": "2026-12-09T15:26:36.936Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "2ae8254b-c922-42dd-8a1d-e09c1b8cb956",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"School Management\".",
+      "sanitizedArgs": {
+        "query": "School Management"
+      },
+      "receipt": {
+        "receiptId": "rcpt_635c5fb08c77",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-09T15:26:36.935Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"School Management\".",
+        "data": {
+          "query": "School Management",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "ad997fac-12f7-41a2-8d25-7018d1dba4d2",
+      "timestamp": "2026-12-09T15:26:17.204Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "2ae8254b-c922-42dd-8a1d-e09c1b8cb956",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"school management\".",
+      "sanitizedArgs": {
+        "query": "school management"
+      },
+      "receipt": {
+        "receiptId": "rcpt_9f910b043ed1",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-09T15:26:17.203Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"school management\".",
+        "data": {
+          "query": "school management",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    },
+    {
+      "id": "bec3945b-06f5-4a54-9023-bbea9fbf4d32",
+      "timestamp": "2026-12-09T15:25:14.105Z",
+      "userId": "usr_rulax_demo",
+      "sessionId": "2ae8254b-c922-42dd-8a1d-e09c1b8cb956",
+      "actionId": null,
+      "eventType": "autonomous_executed",
+      "toolName": "search_information",
+      "permissionKey": "tool.search_information",
+      "category": "search",
+      "riskLevel": "low",
+      "autonomous": true,
+      "status": "executed",
+      "confirmed": true,
+      "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"Demons by Joseah Queen lyrics\".",
+      "sanitizedArgs": {
+        "query": "Demons by Joseah Queen lyrics"
+      },
+      "receipt": {
+        "receiptId": "rcpt_076d28014902",
+        "toolName": "search_information",
+        "confirmed": true,
+        "executedAt": "2026-12-09T15:25:14.103Z",
+        "summary": "Found 0 workspace item(s) and 0 conversation(s) matching \"Demons by Joseah Queen lyrics\".",
+        "data": {
+          "query": "Demons by Joseah Queen lyrics",
+          "items": [],
+          "sessions": []
+        }
+      },
+      "source": "ai_assistant"
+    }
+  ],
+  "workspaceItems": [
+    {
+      "id": "3a9ffe9d-921d-40aa-a117-797a71289f9f",
+      "folder": "Documents",
+      "tags": [],
+      "status": "saved",
+      "metadata": {},
+      "createdAt": "2026-12-10T02:29:34.918Z",
+      "updatedAt": "2026-12-10T02:29:34.918Z",
+      "userId": "usr_rulax_demo",
+      "kind": "document",
+      "title": "rushil",
+      "content": "hi"
+    }
+  ],
+  "securitySettings": {
+    "usr_rulax_demo": {
+      "requireExplicitConfirmationForSensitive": true,
+      "blockExternalDataSharing": false,
+      "sessionTimeoutMinutes": 60,
+      "updatedAt": "2026-12-10T02:27:58.604Z"
+    }
+  }
+}
