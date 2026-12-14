@@ -4,6 +4,7 @@
   "private": true,
   "description": "Rulax Technology - Futuristic 3D Glassmorphic Authentication Portal",
   "scripts": {
+    "start": "node backend/src/server.js",
     "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
     "dev:backend": "npm --prefix backend run dev",
     "dev:frontend": "npm --prefix frontend run dev",
