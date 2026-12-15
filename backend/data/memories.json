@@ -340,6 +340,72 @@
       "memoryEnabled": true,
       "allowedProjectFolders": [],
       "updatedAt": "2026-12-12T12:25:07.958Z"
+    },
+    "usr_f9b01755-0fcb-4553-8075-0edadd48ad44": {
+      "userId": "usr_f9b01755-0fcb-4553-8075-0edadd48ad44",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-13T08:14:21.425Z"
+    },
+    "usr_7ce9036f-d18d-44fd-8522-515f8050b683": {
+      "userId": "usr_7ce9036f-d18d-44fd-8522-515f8050b683",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-13T08:14:28.501Z"
+    },
+    "usr_64e3086d-deca-4c0e-8615-9673cdad1c78": {
+      "userId": "usr_64e3086d-deca-4c0e-8615-9673cdad1c78",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-13T08:15:51.044Z"
+    },
+    "usr_749fb447-3a19-4dc0-b86c-6450a19b8de6": {
+      "userId": "usr_749fb447-3a19-4dc0-b86c-6450a19b8de6",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-14T15:31:25.802Z"
+    },
+    "usr_4719ddb1-9cf2-46b1-97ff-0804b93263b0": {
+      "userId": "usr_4719ddb1-9cf2-46b1-97ff-0804b93263b0",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-14T15:31:29.971Z"
+    },
+    "usr_a8673ff7-8842-4723-b7f9-ecc555099a12": {
+      "userId": "usr_a8673ff7-8842-4723-b7f9-ecc555099a12",
+      "speechSpeed": 1,
+      "responseStyle": "balanced",
+      "preferredLanguage": "en-US",
+      "autoVoiceResponse": true,
+      "voiceInterruption": true,
+      "memoryEnabled": true,
+      "allowedProjectFolders": [],
+      "updatedAt": "2026-12-14T15:32:25.658Z"
     }
   },
   "memories": []
